@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartNotes - Auto Save Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <h2>SmartNotes</h2>
+            <button id="new-note-btn">+ New Note</button>
+        </aside>
+
+        <main class="main-content">
+
+            <section class="notes-list">
+                <h2>My Notes</h2>
+                <!-- Notes will appear here -->
+            </section>
+
+            <section class="editor">
+                <input type="text" placeholder="Note title..." id="note-title">
+
+                <textarea
+                    id="note-content"
+                    placeholder="Start writing your thoughts..."
+                ></textarea>
+
+                <p id="save-status">All changes saved</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
