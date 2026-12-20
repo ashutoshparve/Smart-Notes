@@ -107,3 +107,38 @@ body {
     color: #22a06b;
     margin-top: 20px;
 }
+
+/* 7. Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 180px;
+    }
+
+    .main-content {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .notes-list {
+        width: 100%;
+    }
+
+    .editor {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 15px;
+    }
+}
